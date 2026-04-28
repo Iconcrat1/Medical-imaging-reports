@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiography Hub</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+
+        header {
+            background-color: #0b3d91;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #062a63;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #0b3d91;
+            color: white;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: #0b3d91;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 10px;
+            width: 80%;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Radiography Hub</h1>
+    <p>Upload & Manage Ultrasound Reports</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Upload</a>
+    <a href="#">Reports</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Upload Ultrasound Result</h2>
+        <input type="file" />
+        <br><br>
+        <button onclick="uploadAlert()">Upload</button>
+    </div>
+
+    <div class="card">
+        <h2>About</h2>
+        <p>This platform is designed to help manage and review ultrasound reports easily.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Radiography Hub | For educational use only</p>
+</footer>
+
+<script>
+    function uploadAlert() {
+        alert("Upload feature coming soon!");
+    }
+</script>
+
+</body>
+</html>
